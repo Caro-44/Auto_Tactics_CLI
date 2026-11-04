@@ -6,8 +6,8 @@ Console.WriteLine($"{warrior.Name}: {warrior.Health} de vida.");
 Unit archer = new Unit("Arquero", 6, 2);
 Console.WriteLine($"{archer.Name}: {archer.Health} de vida.");
 
-warrior.TakeDamage(5);
-Console.WriteLine($"{warrior.Name}: {warrior.Health} de vida");
+archer.TakeDamage(warrior.Damage);
+Console.WriteLine($"{archer.Name}: {archer.Health} de vida");
 
 archer.TakeDamage(warrior.Damage);
 Console.WriteLine($"{archer.Name}: {archer.Health} de vida");
