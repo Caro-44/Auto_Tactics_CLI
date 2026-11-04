@@ -1,0 +1,16 @@
+﻿using Auto_Tactics_CLI_1;
+
+Unit warrior = new Unit("Guerrero", 12, 4);
+Console.WriteLine($"{warrior.Name}: {warrior.Health} de vida.");
+
+Unit archer = new Unit("Arquero", 6, 2);
+Console.WriteLine($"{archer.Name}: {archer.Health} de vida.");
+
+warrior.TakeDamage(5);
+Console.WriteLine($"{warrior.Name}: {warrior.Health} de vida");
+
+archer.TakeDamage(warrior.Damage);
+Console.WriteLine($"{archer.Name}: {archer.Health} de vida");
+ 
+Console.WriteLine(warrior.Health);
+Console.WriteLine(archer.Health);
