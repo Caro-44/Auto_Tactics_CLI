@@ -2,20 +2,23 @@
 
 public class Unit
 {
-    public string Name;
-    public int Health;
-    public int Damage;
+    public string Name { get; }
+    public int Damage  { get; }
+    public int maxHealth  { get; }
+    public int Health { get; private set; }
+    public bool IsAlive => Health > 0;
 
-    public Unit(string name, int health, int damage)
+    public Unit(string name, int maxHealth, int damage)
     {
         Name = name;
-        Health = health;
+        maxHealth = maxHealth;
+        Health = maxHealth;
         Damage = damage;
         
     }
 
     public void TakeDamage(int amount)
     {
-        Health -= amount;
+        Health = Math.Max(0, Health - amount);
     }
 }
