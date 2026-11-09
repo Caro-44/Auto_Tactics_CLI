@@ -11,3 +11,6 @@ archer.TakeDamage(warrior.Damage);
 archer.TakeDamage(warrior.Damage);
 Console.WriteLine($"{archer.Name}: {archer.Health} de vida");
 Console.WriteLine(archer.IsAlive);
+
+Player jugador = new Player (0);
+Console.WriteLine($"El jugador tiene: {jugador.Gold} de oro");
