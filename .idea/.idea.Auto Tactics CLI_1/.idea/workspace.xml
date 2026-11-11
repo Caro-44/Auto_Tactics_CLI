@@ -13,10 +13,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="01ea66c2-6db0-4c55-a999-513a3a9a679d" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Auto Tactics CLI/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Auto Tactics CLI/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Auto Tactics CLI/Unit.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Auto Tactics CLI/Unit.cs" afterDir="false" />
-    </list>
+    <list default="true" id="01ea66c2-6db0-4c55-a999-513a3a9a679d" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,6 +25,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Caro-44"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Caro-44/Auto_Tactics_CLI.git",
+    "accountId": "e54f9541-7d37-4c13-93e2-7488de310ee1"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/Auto Tactics CLI_1/Player.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Auto Tactics CLI_1/Unit.cs" root0="FORCE_HIGHLIGHTING" />
@@ -102,6 +111,17 @@
   </component>
   <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="Etapa 1: clase Unit con nombre, vida, daño y TakeDamage" />
@@ -114,7 +134,8 @@
     <MESSAGE value="&quot;El Duelo&quot; (Me tardé 10 minutos)." />
     <MESSAGE value="&quot;Prueba de Economía&quot; (Me tardé 7 minutos)." />
     <MESSAGE value="Rename de Proyecto" />
-    <option name="LAST_COMMIT_MESSAGE" value="Rename de Proyecto" />
+    <MESSAGE value="Rename de Unit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Rename de Unit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
