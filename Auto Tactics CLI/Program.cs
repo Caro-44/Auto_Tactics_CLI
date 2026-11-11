@@ -1,4 +1,4 @@
-﻿using Auto_Tactics_CLI_1;
+﻿using Auto_Tactics_CLI;
 
 Unit warrior = new Unit("Guerrero", 12, 4);
 Console.WriteLine($"{warrior.Name}: {warrior.Health} de vida.");

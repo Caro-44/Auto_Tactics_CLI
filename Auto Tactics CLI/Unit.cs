@@ -1,4 +1,4 @@
-﻿namespace Auto_Tactics_CLI_1;
+﻿namespace Auto_Tactics_CLI;
 
 public class Unit
 {
