@@ -57,4 +57,28 @@ else
 }
 
 Console.WriteLine(" ");
-Console.WriteLine("DUELO DE COMBATE.");
+Console.WriteLine("PRUEBA ECONOMÍA.");
+
+Player player = new Player(3);
+
+Console.WriteLine($"Oro: {player.Gold}");
+
+bool primerGasto = player.TrySpend(2);
+if (primerGasto)
+{
+    Console.WriteLine($"Gastar 2: Aceptado. Oro restante: {player.Gold}");
+}
+else
+{
+    Console.WriteLine($"Gastar 2 Rechazado. Oro restante: {player.Gold}");
+}
+
+bool segundoGasto = player.TrySpend(2);
+if (segundoGasto)
+{
+    Console.WriteLine($"Gastar 2: Aceptado. Oro restante: {player.Gold}");
+}
+else
+{
+    Console.WriteLine($"Gastar 2 Rechazado. Oro restante: {player.Gold}");
+}
