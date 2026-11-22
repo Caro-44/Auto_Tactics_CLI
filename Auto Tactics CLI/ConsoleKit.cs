@@ -1,4 +1,7 @@
-﻿public static class ConsoleKit
+﻿// Utilidades de consola que el curso entrega ya terminadas.
+// No hace falta entender este archivo para usarlas: basta con conocer su interfaz pública.
+// La clase es estática: sus métodos se llaman con el nombre de la clase, sin new.
+public static class ConsoleKit
 {
     // Constructor estático: C# lo ejecuta una sola vez, justo antes del primer uso de la clase.
     static ConsoleKit()

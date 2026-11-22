@@ -1,29 +1,37 @@
 ﻿using Auto_Tactics_CLI;
 
-ConsoleView  view = new ConsoleView();
+ConsoleView View = new ConsoleView();
+List<Army> Waves = new WaveData().CreateWaves();
+ 
+Player Player = new Player();
+Player.Army.TryAdd(new Unit("Guerrero", 12, 4, 1));
+Player.Army.TryAdd(new Unit("Arquero", 6, 2, 1));
+ 
+// waves[0] es la oleada 1: la lista empieza en 0.
+Battle Battle = new Battle(Player.Army, Waves[0]);
+View.ShowMessage("Combate contra la oleada 1 (solo ataca el jugador)");
+ 
+for (int i = 0; i < 4; i++)
+{
+    BattleEvent battleEvent = Battle.NextTurn();
+    View.ShowTurn(Battle, battleEvent);
+}
+
+ConsoleView view = new ConsoleView();
+List<Army> waves = new WaveData().CreateWaves();
+
 Player player = new Player();
+player.Army.TryAdd(new Unit("Guerrero", 12, 4, 1));
+player.Army.TryAdd(new Unit("Arquero", 6, 2, 1));
 
-player.Army.TryAdd(new Unit ("Guerrero", 12, 12));
-player.Army.TryAdd(new Unit ("Arquero", 6, 2));
-player.Army.TryAdd(new Unit ("Mago", 4, 2));
+// waves[0] es la oleada 1: la lista empieza en 0.
+Battle battle = new Battle(player.Army, waves[1]);
+view.ShowMessage("Combate contra la oleada 2");
 
-if (!player.Army.TryAdd(new Unit("Guerrero", 12, 4)))
+while (!battle.IsOver)
 {
-    view.ShowMessage("La fila está llena. El cuarto Guerrero no entra.");
+    BattleEvent battleEvent = battle.NextTurn();
+    view.ShowTurn(battle, battleEvent);
 }
 
-view.ShowArmy("Fila Inicial", player.Army);
-
-player.Army.Swap(0,2);
-
-view.ShowArmy("Fila después del intercambio.", player.Army);
-
-var mage = player.Army.GetUnit(0);
-mage.TakeDamage(10);
-view.ShowArmy("Fila después de recibir daño", player.Army);
-
-var aliveUnits = player.Army.GetAliveUnits();
-foreach (var unit in aliveUnits)
-{
-    Console.WriteLine(unit.Name);
-}
+view.ShowResult(battle);

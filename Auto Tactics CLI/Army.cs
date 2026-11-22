@@ -1,18 +1,18 @@
 ﻿namespace Auto_Tactics_CLI;
-
 public class Army
 {
     private List<Unit> units = new List<Unit>();
-
-    public int Capacity { get; }
+ 
+    public int Capacity {get;}
     public int Count => units.Count;
-    public bool IsFull => Count >= Capacity;
-
+    public bool IsFull => units.Count >= Capacity;
+    public bool IsDefeated => GetAliveUnits().Count == 0;
+ 
     public Army(int capacity)
     {
         Capacity = capacity;
     }
-
+    
     public bool TryAdd(Unit unit)
     {
         if (IsFull) return false;
@@ -20,10 +20,16 @@ public class Army
         units.Add(unit);
         return true;
     }
-
-    public Unit GetUnit(int index)
+    
+    public Unit GetUnit(int position)
     {
-        return units[index];
+        return units[position];
+    }
+    
+    // Lugar de la unidad en la fila, contando también a las derrotadas. -1 si no pertenece.
+    public int GetPosition(Unit unit)
+    {
+        return units.IndexOf(unit);
     }
 
     public void Swap(int first, int second)
@@ -32,7 +38,7 @@ public class Army
         units[first] = units[second];
         units[second] = tmp;
     }
-
+    
     public List<Unit> GetAliveUnits()
     {
         List<Unit> aliveUnits = new List<Unit>();
@@ -44,7 +50,7 @@ public class Army
                 aliveUnits.Add(u);
             }
         }
-
+        
         return aliveUnits;
     }
 }
