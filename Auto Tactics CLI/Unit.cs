@@ -1,25 +1,29 @@
 ﻿namespace Auto_Tactics_CLI;
 
-public class Unit
+public abstract class Unit
 {
     public string Name { get; }
     public int Damage  { get; }
     
     public int Stars { get; }
+    public int Cost { get; }
     
     public int maxHealth  { get; }
     public int Health { get; private set; }
     public bool IsAlive => Health > 0;
 
-    public Unit(string name, int maxHealth, int damage, int stars)
+    protected Unit(string name, int maxHealth, int damage, int stars, int cost)
     {
         Name = name;
+        Cost = cost;
         Stars = stars;
         maxHealth = maxHealth;
         Health = maxHealth;
         Damage = damage;
         
     }
+
+    public abstract bool CanAttackFrom(int position);
 
     public void TakeDamage(int amount)
     {

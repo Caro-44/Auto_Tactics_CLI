@@ -35,3 +35,6 @@ while (!battle.IsOver)
 }
 
 view.ShowResult(battle);
+
+//Quinta parte
+
