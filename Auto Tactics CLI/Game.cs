@@ -11,7 +11,6 @@ public class Game
         private ConsoleView view = new ConsoleView();
         private int currentWave = 0;
         private GamePhase phase = GamePhase.Preparation;
-        
         private bool lastBattleWon;
         private int lastSurvivorCount;
     
@@ -73,7 +72,32 @@ public class Game
         
         private void RunResolution()
         {
-            view.ShowMessage($"Resolución provisional. ¿Ganó el jugador? {lastBattleWon}. Enemigos vivos: {lastSurvivorCount}");
-            phase = GamePhase.Victory;
+            if (!lastBattleWon)
+            {
+                int damage = lastSurvivorCount * DamagePerSurvivor;
+                player.TakeDamage(damage);
+                view.ShowMessage($"Recibes {damage} de daño. Vida: {player.Health}/{player.MaxHealth}");
+            }
+            
+            player.Army.RestoreAll();
+            waves[currentWave].RestoreAll();
+
+            if (player.IsDefeated)
+            {
+                phase = GamePhase.Defeat;
+                return;
+            }
+
+            if (lastBattleWon)
+            {
+                currentWave++;
+                if (currentWave == waves.Count)
+                {
+                    phase = GamePhase.Victory;
+                    return;
+                }
+            }
+            
+            phase = GamePhase.Preparation;
         }
 }
