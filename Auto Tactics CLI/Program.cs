@@ -84,7 +84,7 @@ view.ShowMessage($"Fila llena: {player.Army.Count}/{player.Army.Capacity} | Comp
 
 */
 
-// Sexta Parte Completa
+/* Sexta Parte Completa
 ConsoleView view = new ConsoleView();
 List<Army> waves = new WaveData().CreateWaves();
 Player player = new Player();
@@ -164,3 +164,10 @@ while (!battle.IsOver)
     view.ShowTurn(battle, battleEvent);
 }
 view.ShowResult(battle);
+
+*/
+
+// Séptima parte ("Yo hago")
+
+Game game = new Game();
+game.Run();
