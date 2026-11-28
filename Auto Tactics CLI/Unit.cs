@@ -26,7 +26,7 @@ public abstract class Unit
     {
         Health = Math.Max(0, Health - amount);
     }
-    
+
     public void Restore()
     {
         Health = maxHealth;
