@@ -3,7 +3,7 @@
 public class Shop
 {
     private const int OfferSlots = 3;
-    private const int UnitTypeCount = 3;
+    private const int UnitTypeCount = 4;
 
     // Un espacio comprado se representa con null.
     private List<Unit?> offers = new List<Unit?>();
@@ -73,6 +73,8 @@ public class Shop
                 return new Warrior(1);
             case 1:
                 return new Archer(1);
+            case 2:
+                return new Lancer(1);
             default:
                 return new Mage(1);
         }
